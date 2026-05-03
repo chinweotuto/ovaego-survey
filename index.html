@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ovaego Youth Empowerment Program Survey</title>
+    <meta name="description" content="Join the Ovaego Youth Empowerment Program. Fill out this survey to register your details and skills.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card header-card">
+            <span class="badge">SURVEY</span>
+            <h1>Ovaego Youth Empowerment Program</h1>
+            <p>Please fill in the form below to register your interest and skills.</p>
+        </div>
+
+
+        <div class="card status-card submit-status-msg hidden"></div>
+
+        <form id="empowerment-form" class="survey-form">
+            <div class="card section-card">
+                <h2 class="section-title">PERSONAL INFORMATION</h2>
+                <div class="input-grid">
+                    <div class="form-group">
+                        <label for="name">Full name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="occupation">Occupation</label>
+                        <input type="text" id="occupation" name="occupation">
+                    </div>
+                    <div class="form-group">
+                        <label for="location">Location</label>
+                        <input type="text" id="location" name="location">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="skills">Skills</label>
+                        <input type="text" id="skills" name="skills">
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="description">Brief description about yourself</label>
+                        <textarea id="description" name="description" rows="3"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card section-card">
+                <div class="section-header">
+                    <h2 class="section-title">CATEGORY</h2>
+                    <span class="selected-count" id="category-count">0 SELECTED</span>
+                </div>
+                <p class="section-subtitle">Select all categories that apply to you.</p>
+                
+                <div class="checkbox-buttons-grid">
+                    <label class="checkbox-button">
+                        <input type="checkbox" name="categories" value="Building">
+                        <span class="button-content">
+                            <span class="check-box"></span> Building
+                        </span>
+                    </label>
+                    <label class="checkbox-button">
+                        <input type="checkbox" name="categories" value="Education">
+                        <span class="button-content">
+                            <span class="check-box"></span> Education
+                        </span>
+                    </label>
+                    <label class="checkbox-button">
+                        <input type="checkbox" name="categories" value="Fashion Design">
+                        <span class="button-content">
+                            <span class="check-box"></span> Fashion Design
+                        </span>
+                    </label>
+                    <label class="checkbox-button">
+                        <input type="checkbox" name="categories" value="Tech">
+                        <span class="button-content">
+                            <span class="check-box"></span> Tech
+                        </span>
+                    </label>
+                    <label class="checkbox-button">
+                        <input type="checkbox" name="categories" value="Transport">
+                        <span class="button-content">
+                            <span class="check-box"></span> Transport
+                        </span>
+                    </label>
+                    <label class="checkbox-button">
+                        <input type="checkbox" name="categories" value="Automobile Maintenance">
+                        <span class="button-content">
+                            <span class="check-box"></span> Auto Maintenance
+                        </span>
+                    </label>
+                    <label class="checkbox-button">
+                        <input type="checkbox" name="categories" value="Entertainment">
+                        <span class="button-content">
+                            <span class="check-box"></span> Entertainment
+                        </span>
+                    </label>
+                    <label class="checkbox-button">
+                        <input type="checkbox" name="categories" value="Banking">
+                        <span class="button-content">
+                            <span class="check-box"></span> Banking
+                        </span>
+                    </label>
+                    <label class="checkbox-button">
+                        <input type="checkbox" name="categories" value="Business">
+                        <span class="button-content">
+                            <span class="check-box"></span> Business
+                        </span>
+                    </label>
+                    <label class="checkbox-button">
+                        <input type="checkbox" name="categories" value="Others" id="category-others">
+                        <span class="button-content">
+                            <span class="check-box"></span> Others
+                        </span>
+                    </label>
+                </div>
+                
+                <div class="form-group full-width hidden" id="other-category-container" style="margin-top: 1.25rem;">
+                    <label for="other-category">Please specify</label>
+                    <input type="text" id="other-category" name="other_category" placeholder="Enter your category...">
+                </div>
+            </div>
+
+            <button type="submit" id="submit-btn" class="submit-btn">
+                <span class="btn-text">Submit response</span>
+                <div class="loader hidden"></div>
+            </button>
+            
+            <div class="card status-card submit-status-msg hidden" style="margin-top: 1rem;"></div>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
